@@ -1,0 +1,21 @@
+{
+    "752215547": {
+        "name": "Ifey",
+        "password": "Bcdef@24",
+        "balance": 40000000000.0,
+        "transactions": [
+            {
+                "time": "2026-06-21 10:40:15",
+                "type": "Deposit",
+                "amount": 20000000000.0,
+                "details": ""
+            },
+            {
+                "time": "2026-06-21 12:31:58",
+                "type": "Deposit",
+                "amount": 20000000000.0,
+                "details": ""
+            }
+        ]
+    }
+}
